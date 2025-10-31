@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MARVEL HERO STORE | 아이언맨 굿즈</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #0b0c10;
+            color: #ffffff;
+            text-align: center;
+        }
+        header {
+            background-color: #e62429;
+            padding: 20px 0;
+            font-size: 1.8em;
+            letter-spacing: 2px;
+            font-weight: bold;
+        }
+        .hero-image {
+            background-image: url('https://upload.wikimedia.org/wikipedia/en/e/e0/Iron_Man_bleeding_edge.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 80vh;
+            position: relative;
+        }
+        .hero-text {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: rgba(0, 0, 0, 0.6);
+            padding: 20px 30px;
+            font-size: 2em;
+            border-radius: 10px;
+        }
+        .products {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 50px 0;
+            background-color: #141414;
+        }
+        .product-card {
+            background: #1e1e1e;
+            margin: 15px;
+            border-radius: 10px;
+            width: 250px;
+            overflow: hidden;
+            box-shadow: 0 0 15px rgba(255, 0, 0, 0.3);
+            transition: 0.3s;
+        }
+        .product-card:hover {
+            transform: scale(1.08);
+            box-shadow: 0 0 20px rgba(255, 0, 0, 0.5);
+        }
+        .product-card img {
+            width: 100%;
+            height: auto;
+        }
+        .product-card h3 {
+            padding: 15px 0 5px 0;
+        }
+        .product-card p {
+            color: #ccc;
+            margin-bottom: 10px;
+        }
+        .buy-btn {
+            display: inline-block;
+            background-color: #e62429;
+            color: #fff;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-bottom: 20px;
+            transition: background 0.3s;
+        }
+        .buy-btn:hover {
+            background-color: #ff303c;
+        }
+        footer {
+            background-color: #0b0c10;
+            padding: 20px 0;
+            font-size: 0.9em;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+
+    <header>MARVEL HERO STORE</header>
+
+    <section class="hero-image">
+        <div class="hero-text">아이언맨처럼 멋지게, 당신의 히어로를 만나보세요!</div>
+    </section>
+
+    <section class="products">
+        <div class="product-card">
+            <img src="https://upload.wikimedia.org/wikipedia/en/e/e0/Iron_Man_bleeding_edge.jpg" alt="Iron Man Figure">
+            <h3>아이언맨 피규어</h3>
+            <p>한정판 컬렉터 아이템</p>
+            <a href="#" class="buy-btn">구매하기</a>
+        </div>
+        <div class="product-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Iron_Man_helmet_profile.png" alt="Iron Man Helmet">
+            <h3>아이언맨 헬멧</h3>
+            <p>ARC 리액터 라이트 업 버전</p>
+            <a href="#" class="buy-btn">구매하기</a>
+        </div>
+        <div class="product-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/b/bb/Iron_Man_Mark_III_Suit.jpg" alt="Iron Man Suit">
+            <h3>아이언맨 슈트 레플리카</h3>
+            <p>실물 크기, 완전 LED 업그레이드</p>
+            <a href="#" class="buy-btn">구매하기</a>
+        </div>
+    </section>
+
+    <footer>
+        © 2025 MARVEL HERO STORE | All Rights Reserved.
+    </footer>
+
+</body>
+</html>
